@@ -1,0 +1,90 @@
+0 units 0 0
+0 cmd window 0 0
+31 move 169 216
+32 down
+36 up
+41 move 169 216
+50 text O
+56 text n
+63 text i
+83 move 149 264
+84 down
+88 up
+93 move 149 264
+103 text l
+110 text o
+116 text c
+123 text a
+130 text l
+158 move 326 322
+160 down
+164 up
+169 move 326 322
+200 move 154 197
+202 down
+206 up
+211 move 154 197
+219 text o
+226 text n
+232 text i
+239 text @
+245 text l
+252 text o
+259 text c
+265 text a
+272 text l
+299 move 236 346
+300 down
+304 up
+309 move 236 346
+378 move 241 266
+379 down
+383 up
+388 move 241 266
+442 move 488 279
+512 move 592 316
+514 down
+518 up
+523 move 592 316
+620 move 42 84
+622 down
+626 up
+631 move 42 84
+692 move 764 263
+693 down
+697 up
+702 move 764 263
+802 move 769 40
+803 down
+807 up
+812 move 769 40
+868 move 718 217
+869 down
+873 up
+878 move 718 217
+926 move 778 141
+928 down
+932 up
+937 move 778 141
+975 move 628 214
+976 down
+980 up
+985 move 628 214
+1039 move 589 360
+1040 down
+1044 up
+1049 move 589 360
+1096 move 761 37
+1097 down
+1102 up
+1106 move 761 37
+1154 move 560 371
+1156 down
+1160 up
+1165 move 560 371
+1278 move 338 333
+1413 key Escape down
+1417 key Escape up
+1458 key Escape down
+1462 key Escape up
+1506 move 361 150

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="data"><UniqueIdentifier>{49A16A1E-9D7A-56D8-AEBF-D10666D33024}</UniqueIdentifier></Filter>
+    <Filter Include="data\art"><UniqueIdentifier>{65CCE79D-5B51-5430-B68F-DBA9C611AAEA}</UniqueIdentifier></Filter>
+    <Filter Include="data\fonts"><UniqueIdentifier>{BAFE2176-78C5-56ED-A2A6-60780D1D282D}</UniqueIdentifier></Filter>
+    <Filter Include="data\shaders"><UniqueIdentifier>{50AC55E6-903D-5293-BD80-8DCAB0D22711}</UniqueIdentifier></Filter>
+    <Filter Include="headers"><UniqueIdentifier>{803347CC-6F09-5F37-9FD8-2A8D7D91B2AC}</UniqueIdentifier></Filter>
+    <Filter Include="helpers"><UniqueIdentifier>{1581A2A2-D303-5B48-BC5F-3C05178A945F}</UniqueIdentifier></Filter>
+    <Filter Include="settings"><UniqueIdentifier>{4DDC454D-1D8E-50B9-84A1-3917581E46B3}</UniqueIdentifier></Filter>
+    <Filter Include="tests"><UniqueIdentifier>{D60E789B-5A89-5AA5-B78E-8B51E1763E3F}</UniqueIdentifier></Filter>
+    <Filter Include="thirdparty"><UniqueIdentifier>{7FE08838-41DE-5FF4-964E-28FD535D3FA6}</UniqueIdentifier></Filter>
+    <Filter Include="thirdparty\imgui"><UniqueIdentifier>{2C703D8C-1956-50EF-A379-400F410DF83C}</UniqueIdentifier></Filter>
+    <Filter Include="widgets"><UniqueIdentifier>{458A962B-BC08-54A8-906D-827D1764F7DD}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\build.ps1" />
+    <None Include="data\art\apex.jpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\apex.mjpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\cs2.jpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\cs2.mjpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\fortnite.jpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\fortnite2.jpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\fortnite3.jpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\pubg.jpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\valorant.jpg"><Filter>data\art</Filter></None>
+    <None Include="data\art\warzone.jpg"><Filter>data\art</Filter></None>
+    <None Include="data\fonts\Inter-OFL.txt"><Filter>data\fonts</Filter></None>
+    <None Include="data\fonts\Inter400.ttf"><Filter>data\fonts</Filter></None>
+    <None Include="data\fonts\Inter500.ttf"><Filter>data\fonts</Filter></None>
+    <None Include="data\fonts\Inter600.ttf"><Filter>data\fonts</Filter></None>
+    <None Include="data\fonts\Inter700.ttf"><Filter>data\fonts</Filter></None>
+    <None Include="data\fonts\Inter800.ttf"><Filter>data\fonts</Filter></None>
+    <None Include="data\fonts\Inter900.ttf"><Filter>data\fonts</Filter></None>
+    <None Include="data\shaders\surface.hlsl"><Filter>data\shaders</Filter></None>
+    <None Include="settings\Project.props"><Filter>settings</Filter></None>
+    <None Include="tests\reference.play"><Filter>tests</Filter></None>
+    <None Include="tests\tour.play"><Filter>tests</Filter></None>
+    <None Include="..\README.md" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt"><Filter>thirdparty\imgui</Filter></None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\ids.h"><Filter>data</Filter></ClInclude>
+    <ClInclude Include="headers\base.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="headers\canvas.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="headers\gpu.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="headers\host.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="headers\kern.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="headers\menu.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="headers\renderer.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="headers\review.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="headers\shape.hpp"><Filter>headers</Filter></ClInclude>
+    <ClInclude Include="settings\catalog.hpp"><Filter>settings</Filter></ClInclude>
+    <ClInclude Include="widgets\ui.hpp"><Filter>widgets</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h"><Filter>thirdparty\imgui</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui.h"><Filter>thirdparty\imgui</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h"><Filter>thirdparty\imgui</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h"><Filter>thirdparty\imgui</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h"><Filter>thirdparty\imgui</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h"><Filter>thirdparty\imgui</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h"><Filter>thirdparty\imgui</Filter></ClInclude>
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h"><Filter>thirdparty\imgui</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\Octagon.rc"><Filter>data</Filter></ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\canvas.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClCompile Include="helpers\gpu.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClCompile Include="helpers\host.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClCompile Include="helpers\kern.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClCompile Include="helpers\product.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClCompile Include="helpers\review.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClCompile Include="helpers\settings.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClCompile Include="helpers\shape.cpp"><Filter>helpers</Filter></ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="widgets\ui.cpp"><Filter>widgets</Filter></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp"><Filter>thirdparty\imgui</Filter></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp"><Filter>thirdparty\imgui</Filter></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp"><Filter>thirdparty\imgui</Filter></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp"><Filter>thirdparty\imgui</Filter></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp"><Filter>thirdparty\imgui</Filter></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp"><Filter>thirdparty\imgui</Filter></ClCompile>
+  </ItemGroup>
+</Project>

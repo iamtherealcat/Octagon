@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{D40ACDFC-0BFF-4659-9E64-5ACDB50C601E}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Octagon</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Octagon</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <None Include="..\build.ps1" />
+    <None Include="data\art\apex.jpg" />
+    <None Include="data\art\apex.mjpg" />
+    <None Include="data\art\cs2.jpg" />
+    <None Include="data\art\cs2.mjpg" />
+    <None Include="data\art\fortnite.jpg" />
+    <None Include="data\art\fortnite2.jpg" />
+    <None Include="data\art\fortnite3.jpg" />
+    <None Include="data\art\pubg.jpg" />
+    <None Include="data\art\valorant.jpg" />
+    <None Include="data\art\warzone.jpg" />
+    <None Include="data\fonts\Inter-OFL.txt" />
+    <None Include="data\fonts\Inter400.ttf" />
+    <None Include="data\fonts\Inter500.ttf" />
+    <None Include="data\fonts\Inter600.ttf" />
+    <None Include="data\fonts\Inter700.ttf" />
+    <None Include="data\fonts\Inter800.ttf" />
+    <None Include="data\fonts\Inter900.ttf" />
+    <None Include="data\shaders\surface.hlsl" />
+    <None Include="settings\Project.props" />
+    <None Include="tests\reference.play" />
+    <None Include="tests\tour.play" />
+    <None Include="..\README.md" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\ids.h" />
+    <ClInclude Include="headers\base.hpp" />
+    <ClInclude Include="headers\canvas.hpp" />
+    <ClInclude Include="headers\gpu.hpp" />
+    <ClInclude Include="headers\host.hpp" />
+    <ClInclude Include="headers\kern.hpp" />
+    <ClInclude Include="headers\menu.hpp" />
+    <ClInclude Include="headers\renderer.hpp" />
+    <ClInclude Include="headers\review.hpp" />
+    <ClInclude Include="headers\shape.hpp" />
+    <ClInclude Include="settings\catalog.hpp" />
+    <ClInclude Include="widgets\ui.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\Octagon.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\canvas.cpp" />
+    <ClCompile Include="helpers\gpu.cpp" />
+    <ClCompile Include="helpers\host.cpp" />
+    <ClCompile Include="helpers\kern.cpp" />
+    <ClCompile Include="helpers\product.cpp" />
+    <ClCompile Include="helpers\review.cpp" />
+    <ClCompile Include="helpers\settings.cpp" />
+    <ClCompile Include="helpers\shape.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="widgets\ui.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
